@@ -1,7 +1,9 @@
                                             Capgemini Technologies India Services Ltd.
 
-Client: Volvo Car Corporation | Project: S/4 Hana 1909 development – Agile Delivery
-Period: Aug’21 to till date | Role: Team Lead
+Client: Volvo Car Corporation 
+Project: S/4 Hana 1909 development – Agile Delivery
+Period: Aug’21 to till date 
+Role: Team Lead
 Responsibilities:
 
 1.	Worked on implementing the tax code and tax message on the SBI layout for original, subsequent debit & Credit Invoice.
@@ -17,8 +19,10 @@ Responsibilities:
 
                                            Accenture Solution Pvt Ltd.
 
-Client: Sheseido | Project: S/4 Hana 1909 Support / Roll out project
-Period: Nov’19 – jul’21 | Role: Team Lead
+Client: Sheseido 
+Project: S/4 Hana 1909 Support / Roll out project
+Period: Nov’19 – jul’21
+Role: Team Lead
 Responsibilities:
 
 •	Developed Report:
@@ -37,8 +41,10 @@ Responsibilities:
 
                                                  IBM India Pvt Ltd.
 
-Client: HAVI | Project: S/4 Hana 1809 Implementation
-Period: May’19 – Oct’2019 | Role: Senior SAP ABAP HANA Consultant
+Client: HAVI 
+Project: S/4 Hana 1809 Implementation
+Period: May’19 – Oct’2019 
+Role: Senior SAP ABAP HANA Consultant
 Responsibilities:
 
 •	Developed a Report using AMDP Class for displaying list of BPs based on the partner function, company code etc.
@@ -52,13 +58,15 @@ Responsibilities:
 •	Modified Report to implement Multiple invoice multiple payment and multiple payment scenario that triggers IDoc from SAP to Salesforce System
 •	Modified Financial & Discrepancy Report to add a field Trip ID on the Selection Screen.
 
-Client: Princeton Pharmaceutical | Project: S/4 Hana 1610 Implementation – Agile Delivery
-Period: Feb’18 – Apr’18 | Role: Senior SAP ABAP Workflow Consultant
+Client: Princeton Pharmaceutical 
+Project: S/4 Hana 1610 Implementation – Agile Delivery
+Period: Feb’18 – Apr’18 
+Role: Senior SAP ABAP Workflow Consultant
 Responsibilities:
 
 •	Developed   Adobe form for: 
-          o	Acknowledgement Form.
-          o	Invoice form
+          o   Acknowledgement Form.
+          o   Invoice form
 
 •	Developed report for Price Override
 •	Developed report for Customer Sales Statement
@@ -66,8 +74,10 @@ Responsibilities:
 •	Modified Reconciliation Report by adding Trip ID in the ALV Output
 •	Enhancement for Duplicate PO Check
 
-Client: Philips Morris International | Project: ASM (Agile Methodology)
-Period: Nov’17 – Jan’2018 | Role: Senior SAP ABAP Workflow Consultant
+Client: Philips Morris International 
+Project: ASM (Agile Methodology)
+Period: Nov’17 – Jan’2018 
+Role: Senior SAP ABAP Workflow Consultant
 Responsibilities:
 
 •	Developed   Workflow for: 
@@ -82,15 +92,19 @@ Responsibilities:
 
                              Altimetrik India Pvt Ltd.
 
-Client: NS-Pro | Project: Roll Out
-Period: Julyl’17 – Oct’2017 | Role: Senior SAP ABAP Consultant
+Client: NS-Pro 
+Project: Roll Out
+Period: Julyl’17 – Oct’2017 
+Role: Senior SAP ABAP Consultant
 Responsibilities:
 
 •	Create an RFC for updating the table in the Hana System.
 •	Created a generic Data Source for extraction of Data from HANA System to BI System.
 
-Client: TATA Power Ltd | Project: GST Implementation
-Period: April’17 – June’17 | Role: Senior SAP ABAP Consultant
+Client: TATA Power Ltd 
+Project: GST Implementation
+Period: April’17 – June’17
+Role: Senior SAP ABAP Consultant
 Responsibilities:
 
 •	Implemented GST Notes for the Wave 1.
@@ -100,8 +114,10 @@ Responsibilities:
 •	Helped the functional in solving the issues that were faced during the GST Note Implementation
 
 
-Client: SAP India Pvt Ltd | Project: Arabian Drilling Company (Client Location)
-Period: April’16 – March’17 | Role: Senior SAP ABAP Consultant
+Client: SAP India Pvt Ltd 
+Project: Arabian Drilling Company (Client Location)
+Period: April’16 – March’17 
+Role: Senior SAP ABAP Consultant
 Responsibilities:
 
 •	Developed   Workflow For:
@@ -134,8 +150,10 @@ Responsibilities:
 
                       NTT DATA Global Delivery Services Ltd.
 
-Client: Mercedes-Benz Research & Development India Pvt. Ltd | Project: CoFiCo Template (Client Location)
-Period: Nov’14 – March’16 | Role: Senior SAP ABAP Consultant
+Client: Mercedes-Benz Research & Development India Pvt. Ltd 
+Project: CoFiCo Template (Client Location)
+Period: Nov’14 – March’16 
+Role: Senior SAP ABAP Consultant
 Responsibilities:
 
 •	Managing Workflow Issues by:
@@ -160,7 +178,8 @@ Responsibilities:
 
                             Wipro Technologies Ltd.
 
-Client: Johnson & Johnson | Period: Jan’14 to Oct’14
+Client: Johnson & Johnson 
+Period: Jan’14 to Oct’14
 Role: SAP ABAP Consultant 
 Responsibilities:
 •	Gathered & understood the requirement from the Functional Team and developed the object as per the functional specifications
@@ -179,7 +198,8 @@ Responsibilities:
 •	Created a Module pool to display and modify data from customer table using table control with validations and search help.
 •	Created an interactive report to split pallets massively and create confirmation for Transfer Order,
 
-Client: AB Electrolux | Period: Nov’12 to Oct’13
+Client: AB Electrolux 
+Period: Nov’12 to Oct’13
 Role: SAP ABAP Consultant
 Responsibilities:
 
